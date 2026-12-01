@@ -17,8 +17,8 @@
 I cover the whole path from requirement to production: deciding what to build, building it, and proving it works.
 
 - **Product** — talk to the people who'll use it, turn that into a spec the team builds against, decide what ships first.
-- **Engineering** — web apps and admin tools in TypeScript (Next.js, React), services in Python (FastAPI) on PostgreSQL, integrations with ERPs and third-party systems.
-- **Quality** — test automation: Playwright end to end, pytest on the services.
+- **Engineering** — front end, back end, data, and the integrations between systems. The stack follows the project, not the other way round.
+- **Quality** — automated tests from unit to end-to-end, written with the feature rather than after it.
 - **Team** — the CI checks, conventions and written handoffs the rest of the team works from.
 
 Most of this lives in private repositories. I'm happy to walk through it.
